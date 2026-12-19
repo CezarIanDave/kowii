@@ -1,397 +1,553 @@
 
-const letters = [
-    {
-        id: 1,
-        title: "When You Miss Me",
-        icon: "🥺",
-        subtitle: "A little reminder",
-        content: `Hi, my babab. If you're reading this right now because you miss me, then I just want you to know nga miss pud kaayo tika. I wish I could be there beside you right now, hug you tightly, kiss your forehead, hold your hand, and tell you how much I love you.
+// ==========================================
+// OPEN WHEN... — A LITTLE PIECE OF MY HEART
+// COMPLETE FIXED JAVASCRIPT
+// ==========================================
 
-Sometimes I wish nga pwede lang ko moadto dayon sa imong place whenever you miss me. No need to wait, no need to plan, just me showing up because I want to see you. I miss those simple moments with you, even the random talks, our laughs, our kulit moments, and those times nga magtan-aw lang ta sa usag usa.
 
-I know there are days when we can't be together, and sometimes distance or being busy makes us miss each other even more. But please don't ever think nga being away from you means you're less important to me. You're still the person I want to talk to after a long day. You're still the person I want to share my random thoughts with. And you're still the person I look forward to seeing.
+// ==========================================
+// SCREEN NAVIGATION
+// ==========================================
 
-If you miss me, just remember all the times we've spent together. Remember our memories, our pictures, and all those little moments nga maybe simple ra for others but very special for me.
-
-And babab, even when I'm not beside you, I hope you still feel my love. I'm always cheering for you, thinking of you, and wishing that you're doing okay.
-
-I hope we get to spend more time together soon. More hugs, more kisses, more dates, more pictures, and more memories.
-
-I miss you so much, babab. If I could choose where to be right now, I'd choose to be beside you. Always. I love you! ❤️`
-    },
-
-    {
-        id: 2,
-        title: "When You're Sad",
-        icon: "😢",
-        subtitle: "It's okay to feel",
-        content: `Hi, my love. First of all, come here. I wish I could give you a really tight hug right now. I don't know exactly what happened or what's making you sad, but I hope you know nga you don't have to handle everything by yourself.
-
-Babab, it's okay not to be okay. You don't need to smile just because people expect you to. You don't have to pretend nga happy ka when deep inside you're tired or hurting. You can be honest with me, even if all you can say is that you're having a bad day.
-
-I want you to know that you can always talk to me. You can tell me your problems, your worries, your frustrations, or even the smallest things that made you upset. I may not always have the right words to say, but I promise nga I'll listen. I don't want you to feel like you have to keep everything inside just because you're afraid of being a burden.
-
-And please, babab, don't be too hard on yourself. One bad day doesn't mean you're failing. One mistake doesn't make you a bad person. You are allowed to rest, cry, feel tired, and take your time.
-
-If things feel too heavy right now, let's take things slowly. You don't need to fix everything today. Just breathe, drink some water, rest a little, and remember that this feeling won't last forever.
-
-I wish I could take away whatever is hurting you, but since I can't always do that, I hope I can at least make things a little easier for you.
-
-I'm here, babab. Not just when you're happy, not just when you're smiling, but also when you're sad, tired, confused, and having a hard time.
-
-You are loved even on your worst days. And I hope you never forget that I'm one of the people who will always care about you.
-
-I love you so much, my babab. Please don't give up on yourself. We'll get through the hard days one step at a time. ❤️`
-    },
-
-    {
-        id: 3,
-        title: "When You're Happy",
-        icon: "🌷",
-        subtitle: "Let's celebrate",
-        content: `BABABBB! If you're reading this while you're happy, then I'm happy too! HAHAHA. I hope whatever happened today gave you a reason to smile because you really deserve so many good things.
-
-You know what, babab? One of my favorite things is seeing you happy. Even if it's just a small achievement, a funny story, something you bought, a good result, or something random that made your day, I genuinely want to hear about it.
-
-I hope you never hesitate to share your happiness with me. You can tell me the same story more than once, send me random pictures, or talk about something that might seem small to other people. I don't mind listening because if it makes you happy, then it matters to me too.
-
-I want to be someone you can share your good news with. I want to celebrate your achievements, support your dreams, and remind you how proud I am of you. I hope you know that I'll never feel jealous of your success or make you feel bad for doing better. I want to see you grow and become the person you want to be.
-
-Babab, I hope you continue finding reasons to smile, even during ordinary days. I hope you get more opportunities, more achievements, more blessings, and more moments that make you feel proud of yourself.
-
-And whenever you're happy, please take a picture, enjoy the moment, and don't overthink too much. You deserve to enjoy the good things happening in your life.
-
-I also hope I get to be part of more of those happy moments. I want to laugh with you, celebrate with you, go on random dates with you, and make more memories that we'll look back on someday.
-
-Keep that beautiful smile, babab. I'm always proud of you, even for the little things you think don't matter.
-
-Your happiness will always matter to me. I love you so much! 🌷❤️`
-    },
-
-    {
-        id: 4,
-        title: "When You Need a Hug",
-        icon: "🤗",
-        subtitle: "A warm virtual hug",
-        content: `Hi, babab. Come here first. Imagine nga naa ko sa imong atubangan right now, opening my arms and giving you the biggest, warmest, and longest hug ever.
-
-No need to explain anything. No need to tell me what's wrong right away. Just stay here for a little while. If you're tired, rest. If you want to cry, then cry. If you don't feel like talking, that's okay too. You don't always have to find the right words to explain what you're feeling.
-
-I know there are days when everything feels tiring. Sometimes school, responsibilities, problems, and even your own thoughts can make you feel exhausted. And sometimes, all you really need is someone who will hold you and remind you that everything is going to be okay.
-
-I wish I could be there every time you need a hug. I wish I could hold your hand, rub your back, kiss your forehead, and tell you nga okay ra, babab. You don't have to figure everything out right now.
-
-Please remember that you don't always have to be strong. You can have weak moments too. You can ask for help. You can tell me when you're tired. I don't want you to feel like you need to carry everything alone.
-
-And whenever you feel like the world is being too much, remember that you have someone who wants to understand you, listen to you, and stay beside you.
-
-If I were there right now, I probably wouldn't let go of you that easily. HAHAHA. I'd just hug you until you feel a little better.
-
-So here's a virtual hug, babab. A tight one, with forehead kisses included. I hope you can feel even a little bit of my love through this letter.
-
-I love you, always. Take a little break, my love. You deserve it. 🤗❤️`
-    },
-
-    {
-        id: 5,
-        title: "When You Can't Sleep",
-        icon: "🌙",
-        subtitle: "A goodnight message",
-        content: `Hello, my sleepy babab. Why are you still awake? HAHAHA. What are you thinking about now? I hope you're not stressing yourself too much or thinking about things that can wait until tomorrow.
-
-I wish I could be beside you right now. Maybe I'd hold your hand, play with your hair, give you forehead kisses, and tell you random stories until you finally fall asleep. Or maybe we'd just talk about anything and everything until we both realize it's already late.
-
-But seriously, babab, I want you to rest. I know there are times when your mind gets too busy, even when your body is already tired. Sometimes you think about tomorrow, about things that happened today, or about things that you can't even explain. But please, don't let those thoughts take away your rest.
-
-Whatever is bothering you right now, remember that you don't have to figure everything out tonight. It's okay to leave some things for tomorrow. You deserve to have a peaceful night without worrying about everything.
-
-I hope you know that I'm always here if you need someone to talk to. Even if it's already late, even if you just want to tell me random things, or even if you just want to hear my voice. I would love to be that person for you.
-
-I wish I could tell you good night personally, kiss your forehead, and remind you how much I love you before you close your eyes.
-
-So for now, close your eyes, relax, and get some proper sleep, okay? Don't forget to drink water and make yourself comfortable.
-
-Good night, my babab. I hope you wake up tomorrow feeling better, happier, and more rested.
-
-If I could be anywhere tonight, I'd choose to be beside you. Sweet dreams, my love. I love you so much. ❤️`
-    },
-
-    {
-        id: 6,
-        title: "When You Overthink",
-        icon: "❤️",
-        subtitle: "Please remember this",
-        content: `Hi, my babab. If you're reading this because you're overthinking again, I want you to take a deep breath first, okay?
-
-I know sometimes your mind gets filled with so many thoughts. You start thinking about little things, questioning situations, and maybe even worrying about things that haven't happened. I know it can be hard to stop those thoughts once they start, but I hope you don't let them make you forget how much you mean to me.
-
-Babab, please don't ever think nga you are not important to me. Don't think that I don't care just because I'm busy, quiet, or unable to reply right away. There will be times when things get hectic, but that doesn't mean my feelings for you suddenly change.
-
-If there's something bothering you about me or about us, please tell me. I would rather have a conversation with you than let you spend the whole night overthinking by yourself. We can talk about things, clear misunderstandings, and understand each other better.
-
-I know I'm not perfect. There will be times when I make mistakes, when I say something wrong, or when I fail to understand what you're feeling. But please know that I don't want to hurt you. I want to learn how to love you better, understand you better, and become someone you can feel safe with.
-
-And babab, please don't compare yourself to other people. You don't need to be like anyone else to deserve my love. You don't need to change who you are just to feel enough for me.
-
-I chose you because you're you. I love your personality, your smile, your little habits, your kulit side, and even those little things that you sometimes don't notice about yourself.
-
-So whenever your thoughts start telling you otherwise, please come back to this letter and remember that you're loved.
-
-I want us to communicate, trust each other, and keep choosing each other even when things aren't easy.
-
-Don't let your overthinking convince you that you're alone in this relationship. I'm here too, babab. I want to work things out with you.
-
-I love you, and I hope you never forget that. ❤️`
-    },
-
-    {
-        id: 7,
-        title: "Our Anniversary",
-        icon: "💍",
-        subtitle: "A letter from my heart",
-        content: `Happy anniversary, my babab! ❤️
-
-Look at us, another month or another year together. Sometimes I still think about how we started and how someone who was once just a person I wanted to know became someone so important in my life.
-
-I honestly don't know how to put everything into words, but I want to take this chance to thank you for being part of my life.
-
-Thank you for loving me, for being patient with me, for understanding me, and for staying even during the days when things aren't always easy. Thank you for all the little things you do, even the ones you probably don't realize I notice.
-
-I love our simple moments together. Our random conversations, our jokes, our kulit moments, our pictures, and even those times when we're just doing nothing but enjoying each other's company. Those moments may look ordinary, but they're special to me because I get to experience them with you.
-
-I know we're not a perfect couple. We have misunderstandings, disagreements, and moments when we don't understand each other right away. Sometimes we might get upset, feel tired, or have different opinions. But I hope we never forget that we're on the same team.
-
-I don't want us to be the kind of couple who gives up just because things get difficult. I want us to learn from our mistakes, communicate better, become more patient, and understand each other as we grow.
-
-Babab, I want you to know that I'm serious about us. I'm not only here because of the happy moments or because everything feels good right now. I want to be here through the ordinary days, the difficult days, the stressful days, and all the unexpected things life brings.
-
-I want to support your dreams. I want to celebrate your achievements. I want to see you become successful and happy. I want to be someone you can share your good news with and someone you can run to when you need comfort.
-
-There are still so many things I want to do with you. More dates, more food trips, more pictures, more random adventures, more late-night conversations, more hugs, and more anniversaries.
-
-I know we still have a lot to learn about each other, and that's okay. I don't expect us to figure everything out immediately. I just hope we continue making an effort for each other.
-
-Thank you for choosing me, babab. Thank you for making me feel loved and for giving me memories that I'll always treasure.
-
-If there's one thing I want you to be sure of, it's that I still want you. I still choose you. And I still look forward to all the days that we haven't experienced together yet.
-
-Happy anniversary, my babab. I love you so much. Here's to more memories, more growth, and more years of us. Always remember, it's still you. Always you. 💙`
-    },
-
-    {
-        id: 8,
-        title: "When You Feel You're Not Enough",
-        icon: "🥺",
-        subtitle: "You are more than enough",
-        content: `Hi, my babab. I hope you read this slowly and remember every word because I really want you to understand how much you mean to me.
-
-First, I want you to know that you are enough. You don't need to be perfect. You don't need to look perfect every day, act happy all the time, or have everything figured out just to deserve love.
-
-I know there are days when you might look at yourself and feel like you're lacking something. Maybe you compare yourself to other people, question your appearance, or feel like you're not doing enough. But babab, I wish you could see yourself through my eyes, even just for a moment.
-
-I see someone who deserves to be loved. Someone who has her own beauty, her own personality, and her own little ways of making people happy. I see someone who tries, someone who cares, and someone who deserves to feel appreciated.
-
-Please don't be too hard on yourself whenever you make mistakes. You are still learning, and you don't have to get everything right. You are allowed to have bad days, make wrong decisions, feel insecure, and sometimes not know what to do. None of those things make you less worthy.
-
-And please remember that you don't have to compete with anyone. You don't need to be prettier than someone else, more successful than someone else, or better than anyone just to feel special.
-
-To me, you're not someone I want to compare with other people. You're someone I want to appreciate, understand, and love.
-
-I hope you never feel like you have to pretend around me. You can show me your messy hair, your sleepy face, your random moods, your insecurities, and even the parts of yourself that you're still trying to accept.
-
-I don't want you to feel like you need to be a different person just to keep my love. I want you to feel comfortable being yourself with me.
-
-Babab, I'm proud of you. Even when you don't feel proud of yourself, I hope you remember that every little effort counts. I see how hard you try, and I hope you give yourself credit for that.
-
-You deserve kindness, patience, respect, and genuine love. And I hope I can continue giving those things to you through my words and actions.
-
-Whenever you feel like you're not enough, read this again. I hope it reminds you that you are special, you are appreciated, and you are loved.
-
-You don't have to be perfect to be my favorite person.
-
-I love you exactly as you are, my babab. Please never forget that. ❤️`
-    }
-];
-
-const STORAGE_KEY = "open_when_opened_letters";
-
-let openedLetters = JSON.parse(
-    localStorage.getItem(STORAGE_KEY) || "[]"
-);
-
-
-// NAVIGATION
+const navButtons = document.querySelectorAll(".nav-btn");
+const screens = document.querySelectorAll(".screen");
 
 function showScreen(screenId) {
-    document.querySelectorAll(".screen").forEach(screen => {
+    screens.forEach(screen => {
         screen.classList.remove("active");
     });
 
-    document.getElementById(screenId).classList.add("active");
-
-    document.querySelectorAll(".nav-btn").forEach(button => {
+    navButtons.forEach(button => {
         button.classList.toggle(
             "active",
             button.dataset.screen === screenId
         );
     });
+
+    const selectedScreen = document.getElementById(screenId);
+
+    if (selectedScreen) {
+        selectedScreen.classList.add("active");
+    }
+
+    if (screenId !== "memoriesSection") {
+        stopMusic();
+    }
 }
 
-document.querySelectorAll(".nav-btn").forEach(button => {
+navButtons.forEach(button => {
     button.addEventListener("click", () => {
         showScreen(button.dataset.screen);
     });
 });
 
 
-// DISPLAY LETTER CARDS
+// ==========================================
+// MEMORY MUSIC PLAYER — PURE MP3
+// ==========================================
 
-function displayLetters() {
-    const grid = document.getElementById("lettersGrid");
+const songs = {
+    beginning: "music/music1.mp3",
+    favorite: "music/music2.mp3",
+    adventures: "music/music3.mp3",
+    forever: "music/music4.mp3"
+};
 
-    grid.innerHTML = "";
+const audioPlayer = new Audio();
+audioPlayer.loop = false;
 
-    letters.forEach(letter => {
-        const isOpened = openedLetters.includes(letter.id);
+let currentSong = null;
+let isPaused = false;
+
+function playMemorySong(songKey) {
+    const song = songs[songKey];
+
+    if (!song) return;
+
+    if (currentSong === songKey) {
+        if (isPaused) {
+            audioPlayer.play()
+                .then(() => {
+                    isPaused = false;
+                    updateMusicStatus();
+                })
+                .catch(error => console.error(error));
+        } else {
+            audioPlayer.pause();
+            isPaused = true;
+            updateMusicStatus();
+        }
+
+        return;
+    }
+
+    audioPlayer.pause();
+    audioPlayer.currentTime = 0;
+
+    currentSong = songKey;
+    isPaused = false;
+
+    audioPlayer.src = song;
+    audioPlayer.load();
+
+    audioPlayer.play()
+        .then(updateMusicStatus)
+        .catch(error => {
+            console.error("MP3 playback error:", error);
+
+            alert(
+                "Unable to play this song. Check if the MP3 is uploaded inside the music folder."
+            );
+
+            currentSong = null;
+            isPaused = false;
+            updateMusicStatus();
+        });
+}
+
+function stopMusic() {
+    audioPlayer.pause();
+    audioPlayer.currentTime = 0;
+
+    currentSong = null;
+    isPaused = false;
+
+    updateMusicStatus();
+}
+
+function updateMusicStatus() {
+    const indicator = document.getElementById("musicStatus");
+
+    if (!indicator) return;
+
+    if (!currentSong) {
+        indicator.textContent = "♫ No music playing";
+    } else if (isPaused) {
+        indicator.textContent = "♫ Music paused";
+    } else {
+        indicator.textContent = "♫ Playing your memory song";
+    }
+}
+
+document.querySelectorAll(".memory-card").forEach(card => {
+    card.addEventListener("click", () => {
+        playMemorySong(card.dataset.song);
+    });
+
+    card.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            playMemorySong(card.dataset.song);
+        }
+    });
+});
+
+audioPlayer.addEventListener("ended", () => {
+    currentSong = null;
+    isPaused = false;
+    updateMusicStatus();
+});
+
+window.addEventListener("beforeunload", () => {
+    audioPlayer.pause();
+});
+
+
+// ==========================================
+// OPEN WHEN LETTERS
+// ==========================================
+
+// IMPORTANT: These messages are stored in JavaScript.
+// The cards will be automatically created inside lettersGrid.
+
+const letters = {
+
+    miss: {
+        icon: "🥺",
+        subtitle: "A little reminder that I'm always here.",
+        title: "When You Miss Me 🥺",
+        content: `
+Babab, if you're reading this because you miss me, I want you to know nga I miss you too. More than you probably realize.
+
+I know there are times nga dili ta magkuyog, and I wish I could just be beside you, hug you, hold your hand, and tell you everything is okay.
+
+I may not always be physically there, but please remember nga naa ra ko diri. Even when we're busy, even when we don't talk every second, my love for you doesn't change.
+
+I hope you never doubt how much you mean to me. You're someone I always want to come home to.
+
+I love you so much, babab. Hangtod sa sunod nato nga pagkita, imagine nga gihatagan tika og tight hug. ❤️
+`
+    },
+
+    sad: {
+        icon: "😢",
+        subtitle: "You don't have to be okay all the time.",
+        title: "When You're Sad 😢",
+        content: `
+Babab, I wish I could take away whatever is making you sad right now.
+
+I know I can't fix everything, and I know there are problems nga even I cannot solve for you. But please remember nga you don't have to face everything alone.
+
+It's okay to cry. It's okay to feel tired. It's okay if today isn't your best day. You don't have to pretend nga okay ra ka when you're really not.
+
+I want you to feel safe telling me what you're feeling. I will listen, even if you repeat the same story many times. I won't get tired of understanding you.
+
+Please be gentle with yourself, babab. You're doing better than you think.
+
+I love you, especially on the days when you find it difficult to love yourself. ❤️
+`
+    },
+
+    happy: {
+        icon: "🌷",
+        subtitle: "Your happiness makes me happy too.",
+        title: "When You're Happy 🌷",
+        content: `
+Babab, I hope you're smiling while reading this!
+
+I love seeing you happy. Even the smallest things that make you smile make me happy too.
+
+I hope you never stop enjoying the little things in life. You deserve every beautiful moment, every good news, every achievement, and every reason to smile.
+
+I want to celebrate with you, whether it's something big or something simple. I want to hear your stories, your random thoughts, and all the things that made your day.
+
+Please don't ever think that your happiness is something small to me. Your happiness matters to me.
+
+Keep smiling, babab. I hope I can be one of the reasons behind that smile for a very long time.
+
+I love seeing you happy. Always. ❤️
+`
+    },
+
+    hug: {
+        icon: "🤗",
+        subtitle: "Imagine my arms around you.",
+        title: "When You Need a Hug 🤗",
+        content: `
+Come here, babab. If I could, I would hug you right now and hold you for as long as you need.
+
+No explanations needed. No need to say anything. Just rest for a while and let yourself breathe.
+
+I know life can be overwhelming sometimes. There are days when everything feels heavy, and all you want is someone who will make you feel that you're not alone.
+
+I may not always know the perfect words to say, but I will always try to make you feel loved and appreciated.
+
+I hope this little letter reminds you that someone loves you very much.
+
+Imagine me hugging you tightly and whispering, "It's okay, babab. I'm here." ❤️
+`
+    },
+
+    sleep: {
+        icon: "🌙",
+        subtitle: "Rest your mind and heart tonight.",
+        title: "When You Can't Sleep 🌙",
+        content: `
+Babab, why are you still awake? HAHAHA.
+
+I hope you're not overthinking too much tonight. Whatever happened today, you can rest now.
+
+You don't need to figure everything out before sleeping. Tomorrow is another day, and you can take things one step at a time.
+
+I wish I could be beside you, holding your hand until you fall asleep.
+
+I hope your mind becomes peaceful and your heart feels lighter tonight.
+
+Always remember nga you're loved, you're important, and you're never a burden to me.
+
+Good night, babab. Sleep well and dream sweetly. I love you. ❤️
+`
+    },
+
+    overthink: {
+        icon: "❤️",
+        subtitle: "Let's choose understanding over worrying.",
+        title: "When You Overthink ❤️",
+        content: `
+Babab, please take a deep breath first.
+
+I know sometimes your mind makes you think about things that haven't even happened. Sometimes you worry about small things, and sometimes you question yourself.
+
+But I want you to remember nga you don't have to overthink everything when it comes to us.
+
+If something bothers you, tell me. If something makes you uncomfortable, let's talk about it. I would rather understand what you're feeling than let you keep everything to yourself.
+
+I won't promise that we'll never have misunderstandings. We're both human, and we'll have days nga dili ta magkasinabot.
+
+But I want us to keep choosing communication, understanding, and patience.
+
+Babab, I choose you. Not only on easy days, but also on difficult ones.
+
+You are loved. Please never forget that. ❤️
+`
+    },
+
+    anniversary: {
+        icon: "💍",
+        subtitle: "A little letter for our special day.",
+        title: "Our Anniversary 💍",
+        content: `
+Happy anniversary, babab! ❤️
+
+Another beautiful chapter with you, and honestly, I'm still thankful nga ikaw akong kauban ani nga journey.
+
+Thank you for staying, for understanding me, for loving me, and for making ordinary days feel special.
+
+I know we're not perfect. We have our own differences, mistakes, and misunderstandings. But despite all of that, I'm still happy that I get to experience life with you.
+
+I love our random conversations, our little jokes, our memories, and even the simple moments nga kita ra duha.
+
+I don't know exactly what the future holds, but I hope we continue growing together. I hope we achieve our dreams, support each other, and create more memories.
+
+Thank you for being my person, babab.
+
+If I could choose again, I would still choose you.
+
+Happy anniversary. I love you so much. ❤️
+`
+    },
+
+    enough: {
+        icon: "🥺",
+        subtitle: "You are already worthy of love.",
+        title: "When You Feel You're Not Enough 🥺",
+        content: `
+Babab, I hope you see yourself the way I see you.
+
+I know there are times when you compare yourself to others or feel like you're not doing enough.
+
+But please don't be too hard on yourself.
+
+You don't need to be perfect to deserve love. You don't need to have everything figured out. You don't need to change yourself just to prove that you're worthy.
+
+I love you as a person, not because of what you can do or what you can give me.
+
+Even on your tired days, even when you make mistakes, even when you feel lost, you are still someone worth loving and appreciating.
+
+I hope you never forget how special you are to me.
+
+You're enough, babab. More than enough.
+
+I love you, always. ❤️
+`
+    }
+
+};
+
+
+// ==========================================
+// GENERATE THE 8 LETTER CARDS
+// ==========================================
+
+const lettersGrid = document.getElementById("lettersGrid");
+
+const openedLettersKey = "open_when_opened_letters";
+
+let openedLetters = [];
+
+try {
+    openedLetters = JSON.parse(
+        localStorage.getItem(openedLettersKey) || "[]"
+    );
+
+    if (!Array.isArray(openedLetters)) {
+        openedLetters = [];
+    }
+} catch (error) {
+    openedLetters = [];
+}
+
+function createLetterCards() {
+    if (!lettersGrid) return;
+
+    lettersGrid.innerHTML = "";
+
+    Object.entries(letters).forEach(([key, letter]) => {
 
         const card = document.createElement("div");
 
-        card.className = `letter-card ${isOpened ? "opened" : ""}`;
+        card.className = "letter-card";
+        card.dataset.letter = key;
+        card.tabIndex = 0;
+        card.setAttribute("role", "button");
 
         card.innerHTML = `
-            <div class="letter-icon">${letter.icon}</div>
+            <div class="letter-card-icon">${letter.icon}</div>
             <h3>${letter.title}</h3>
-            <p>${isOpened ? "Opened ✓" : "Tap to open ♡"}</p>
+            <p>${letter.subtitle}</p>
+            <span class="letter-status">
+                ${openedLetters.includes(key) ? "✓ Opened" : "♡ Open me"}
+            </span>
         `;
 
+        if (openedLetters.includes(key)) {
+            card.classList.add("opened");
+        }
+
         card.addEventListener("click", () => {
-            openLetter(letter.id);
+            openLetter(key);
         });
 
-        grid.appendChild(card);
-    });
+        card.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openLetter(key);
+            }
+        });
 
-    updateProgress();
+        lettersGrid.appendChild(card);
+    });
 }
 
 
-// OPEN LETTER
+// ==========================================
+// LETTER MODAL
+// ==========================================
 
-function openLetter(id) {
-    const letter = letters.find(item => item.id === id);
+const letterModal = document.getElementById("letterModal");
 
-    if (!letter) return;
+const letterTitle = document.getElementById("letterTitle");
+const letterBody = document.getElementById("letterBody");
+const letterIcon = document.getElementById("letterIcon");
+const letterSubtitle = document.getElementById("letterSubtitle");
 
-    document.getElementById("letterTitle").textContent =
-        `${letter.icon} ${letter.title}`;
+function openLetter(letterKey) {
+    const letter = letters[letterKey];
 
-    document.getElementById("letterContent").textContent =
-        letter.content;
+    if (!letter || !letterModal) return;
 
-    document.getElementById("letterModal").classList.add("show");
+    letterTitle.textContent = letter.title;
+    letterBody.textContent = letter.content.trim();
+    letterIcon.textContent = letter.icon;
+    letterSubtitle.textContent = letter.subtitle;
 
-    if (!openedLetters.includes(id)) {
-        openedLetters.push(id);
+    // Original CSS uses .show for modals.
+    letterModal.classList.add("show");
+
+    if (!openedLetters.includes(letterKey)) {
+        openedLetters.push(letterKey);
 
         localStorage.setItem(
-            STORAGE_KEY,
+            openedLettersKey,
             JSON.stringify(openedLetters)
         );
     }
 
-    displayLetters();
+    createLetterCards();
+    updateLetterProgress();
 }
-
-
-// CLOSE LETTER
 
 function closeLetter() {
-    document.getElementById("letterModal").classList.remove("show");
+    if (letterModal) {
+        letterModal.classList.remove("show");
+    }
+}
+
+if (letterModal) {
+    letterModal.addEventListener("click", event => {
+        if (event.target === letterModal) {
+            closeLetter();
+        }
+    });
 }
 
 
-// PROGRESS BAR
+// ==========================================
+// LETTER PROGRESS
+// ==========================================
 
-function updateProgress() {
-    const total = letters.length;
-    const opened = openedLetters.length;
+function updateLetterProgress() {
+    const totalLetters = Object.keys(letters).length;
+    const openedCount = openedLetters.length;
 
-    const percentage = (opened / total) * 100;
+    const progressText = document.getElementById("progressText");
+    const progressFill = document.getElementById("progressFill");
+    const finalSurprise = document.getElementById("finalSurprise");
 
-    document.getElementById("progressText").textContent =
-        `${opened} / ${total} opened`;
+    if (progressText) {
+        progressText.textContent =
+            `${openedCount} / ${totalLetters} opened`;
+    }
 
-    document.getElementById("progressFill").style.width =
-        `${percentage}%`;
+    if (progressFill) {
+        progressFill.style.width =
+            `${(openedCount / totalLetters) * 100}%`;
+    }
 
-    const surprise = document.getElementById("finalSurprise");
-
-    if (opened === total) {
-        surprise.classList.remove("hidden");
-    } else {
-        surprise.classList.add("hidden");
+    if (finalSurprise) {
+        if (openedCount >= totalLetters) {
+            finalSurprise.classList.remove("hidden");
+        } else {
+            finalSurprise.classList.add("hidden");
+        }
     }
 }
 
 
+// ==========================================
 // FINAL SURPRISE
+// ==========================================
+
+const surpriseModal = document.getElementById("surpriseModal");
 
 function openSurprise() {
-    document.getElementById("surpriseModal").classList.add("show");
+    if (
+        openedLetters.length >= Object.keys(letters).length &&
+        surpriseModal
+    ) {
+        surpriseModal.classList.add("show");
+    }
 }
 
 function closeSurprise() {
-    document.getElementById("surpriseModal").classList.remove("show");
+    if (surpriseModal) {
+        surpriseModal.classList.remove("show");
+    }
+}
+
+if (surpriseModal) {
+    surpriseModal.addEventListener("click", event => {
+        if (event.target === surpriseModal) {
+            closeSurprise();
+        }
+    });
 }
 
 
-// CLOSE MODALS WHEN CLICKING OUTSIDE
-
-document.getElementById("letterModal").addEventListener("click", event => {
-    if (event.target.id === "letterModal") {
-        closeLetter();
-    }
-});
-
-document.getElementById("surpriseModal").addEventListener("click", event => {
-    if (event.target.id === "surpriseModal") {
-        closeSurprise();
-    }
-});
-
-
-// ESCAPE KEY
-
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape") {
-        closeLetter();
-        closeSurprise();
-    }
-});
-
-
-// FLOATING HEART ANIMATION
+// ==========================================
+// FLOATING HEARTS
+// ==========================================
 
 function createFloatingHeart() {
     const heart = document.createElement("div");
 
-    heart.className = "floating-heart";
-    heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+    heart.classList.add("floating-heart");
+
+    const heartSymbols = ["♡", "♥", "💕", "💗"];
+
+    heart.textContent =
+        heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
 
     heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
     heart.style.fontSize = (12 + Math.random() * 18) + "px";
-    heart.style.animationDuration = (6 + Math.random() * 5) + "s";
 
     document.body.appendChild(heart);
 
     setTimeout(() => {
         heart.remove();
-    }, 11000);
+    }, 10000);
 }
 
-setInterval(createFloatingHeart, 1300);
+setInterval(createFloatingHeart, 1000);
 
 
-// INITIALIZE
+// ==========================================
+// INITIALIZE WEBSITE
+// ==========================================
 
-displayLetters();
+createLetterCards();
+updateLetterProgress();
+updateMusicStatus();
+
+console.log("Open When... website loaded successfully! 💙");
