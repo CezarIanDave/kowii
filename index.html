@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open When... | A Little Piece of My Heart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-hearts" id="backgroundHearts"></div>
+
+    <header>
+        <a href="#" class="logo" onclick="showScreen('home'); return false;">
+            <span>♡</span> For My Babab
+        </a>
+
+        <nav class="main-nav">
+            <button class="nav-btn active" data-screen="home">Home</button>
+            <button class="nav-btn" data-screen="memoriesSection">Memories</button>
+            <button class="nav-btn" data-screen="lettersSection">Letters</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SCREEN -->
+        <section class="screen home-screen active" id="home">
+
+            <div class="home-content">
+                <div class="small-label">A LITTLE SOMETHING FOR YOU ♡</div>
+
+                <h1>Open When...</h1>
+
+                <h2>A Little Piece of My Heart</h2>
+
+                <div class="home-divider">
+                    <span>♡</span>
+                </div>
+
+                <p class="home-message">
+                    For the days when you need a little reminder
+                    of how much you are loved.
+                </p>
+
+                <p class="home-submessage">
+                    No matter what you're feeling, there's always
+                    a little message waiting for you here.
+                </p>
+
+                <button class="primary-btn" onclick="showScreen('lettersSection')">
+                    Open Your Letters <span>♡</span>
+                </button>
+
+                <div class="home-signature">
+                    Made with love, just for you.
+                </div>
+            </div>
+
+            <div class="home-decoration decoration-one">♡</div>
+            <div class="home-decoration decoration-two">♡</div>
+            <div class="home-decoration decoration-three">✧</div>
+        </section>
+
+
+        <!-- MEMORIES SCREEN -->
+        <section class="screen memories-section" id="memoriesSection">
+
+            <div class="section-heading">
+                <span class="small-label">OUR LITTLE WORLD</span>
+                <h1>Our Memories</h1>
+                <p>Some of my favorite moments are the ones I spend with you.</p>
+            </div>
+
+            <div class="memory-grid">
+
+                <div class="memory-card">
+                    <div class="memory-image">
+                        <img src="image/photo1.jpg" alt="Our beginning">
+                    </div>
+                    <h3>Our Beginning</h3>
+                    <p>Where our little story started.</p>
+                </div>
+
+                <div class="memory-card">
+                    <div class="memory-image">
+                        <img src="image/photo2.jpg" alt="Favorite moments">
+                    </div>
+                    <h3>Favorite Moments</h3>
+                    <p>Little moments I never want to forget.</p>
+                </div>
+
+                <div class="memory-card">
+                    <div class="memory-image">
+                        <img src="image/photo3.jpg" alt="Little adventures">
+                    </div>
+                    <h3>Little Adventures</h3>
+                    <p>Everywhere is better when I'm with you.</p>
+                </div>
+
+                <div class="memory-card">
+                    <div class="memory-image">
+                        <img src="image/photo4.jpg" alt="Forever us">
+                    </div>
+                    <h3>Forever Us</h3>
+                    <p>More memories waiting to happen.</p>
+                </div>
+
+            </div>
+
+            <p class="memory-footer">
+                And these are only a few of the many memories I want to make with you. ♡
+            </p>
+
+        </section>
+
+
+        <!-- LETTERS SCREEN -->
+        <section class="screen letters-section" id="lettersSection">
+
+            <div class="letters-heading">
+                <span class="small-label">A MESSAGE FOR EVERY MOOD</span>
+                <h1>Open When...</h1>
+                <p>Choose a letter depending on what you're feeling, babab.</p>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>Your little collection of love</span>
+                    <span id="progressText">0 / 8 opened</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="letters-grid" id="lettersGrid"></div>
+
+            <div class="final-surprise hidden" id="finalSurprise">
+                <p>You opened all my little letters! ♡</p>
+                <button class="surprise-btn" onclick="openSurprise()">
+                    One Last Surprise ✨
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- LETTER MODAL -->
+    <div class="modal-overlay" id="letterModal">
+
+        <div class="letter-modal">
+
+            <button class="close-btn" onclick="closeLetter()">×</button>
+
+            <div class="modal-heart">♡</div>
+
+            <span class="small-label">A LETTER JUST FOR YOU</span>
+
+            <h2 id="letterTitle">When You Miss Me</h2>
+
+            <div class="letter-divider">♡ ───── ♡</div>
+
+            <div class="letter-content" id="letterContent"></div>
+
+            <div class="letter-ending">
+                Always yours, babab. ♡
+            </div>
+
+            <button class="primary-btn modal-close" onclick="closeLetter()">
+                Close Letter ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FINAL SURPRISE MODAL -->
+    <div class="modal-overlay" id="surpriseModal">
+
+        <div class="surprise-modal">
+
+            <button class="close-btn" onclick="closeSurprise()">×</button>
+
+            <div class="surprise-big-heart">♥</div>
+
+            <span class="small-label">MY FAVORITE PERSON</span>
+
+            <h2>It's Always You, Babab.</h2>
+
+            <p>
+                If I could choose someone to love all over again,
+                someone to laugh with, make memories with, and
+                experience life with, I would still choose you.
+            </p>
+
+            <p>
+                Thank you for being part of my life. I hope this
+                little website reminds you that you are loved,
+                appreciated, and never alone.
+            </p>
+
+            <p>
+                I don't know everything that the future holds,
+                but I know that I want more memories with you.
+                More ordinary days, more adventures, more laughter,
+                and more anniversaries.
+            </p>
+
+            <h3>It's you. It has always been you. ♡</h3>
+
+            <div class="surprise-signature">
+                I love you so much, my babab. 💙
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
